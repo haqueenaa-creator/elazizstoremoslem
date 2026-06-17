@@ -1,0 +1,125 @@
+/* Custom Styles for El Aziz Moslem Store */
+
+/* Theme Variables */
+:root {
+  --color-primary: #005c55;
+  --color-primary-container: #0f766e;
+  --color-on-primary: #ffffff;
+  --color-secondary: #795900;
+  --color-secondary-container: #ffc641;
+  --color-background: #f7faf8;
+  --color-on-background: #181c1c;
+  --color-surface: #f7faf8;
+  --color-surface-container: #ebefed;
+  --color-outline: #6e7977;
+  --color-outline-variant: #bdc9c6;
+}
+
+/* Material Symbols Outlined Alignment */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+/* Background Patterns & Overlays */
+.islamic-pattern {
+  background-image: radial-gradient(var(--color-primary) 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  opacity: 0.05;
+}
+
+.islamic-pattern-dense {
+  background-image: radial-gradient(circle at 2px 2px, rgba(0, 92, 85, 0.05) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.pattern-overlay {
+  background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+  opacity: 0.03;
+}
+
+.pattern-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23005c55' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-outline-variant);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--color-outline);
+}
+
+.product-gallery-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.product-gallery-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Micro-interactions & Shadows */
+.product-card-shadow {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.product-card-shadow:hover {
+  box-shadow: 0px 10px 30px rgba(212, 160, 23, 0.08);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.7s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideInUp 0.7s ease-out forwards;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 0.7s ease-out forwards;
+}
+
+/* Utility to ensure smooth transitions */
+.transition-all-300 {
+  transition: all 0.3s ease;
+}

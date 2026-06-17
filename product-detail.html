@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Koko Kurta Premium Al-Fatih | El Aziz Moslem Store</title>
+    <meta name="description" content="Beli Koko Kurta Premium Al-Fatih eksklusif di El Aziz Moslem Store. Dibuat dari bahan linen berkualitas tinggi yang adem dan nyaman digunakan.">
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005c55",
+                        "primary-container": "#0f766e",
+                        "on-primary": "#ffffff",
+                        "secondary": "#795900",
+                        "secondary-container": "#ffc641",
+                        "background": "#f7faf8",
+                        "on-background": "#181c1c",
+                        "surface": "#f7faf8",
+                        "surface-container-low": "#f1f4f3",
+                        "surface-container-high": "#e5e9e7",
+                        "on-surface-variant": "#3e4947",
+                        "outline-variant": "#bdc9c6",
+                        "on-primary-fixed-variant": "#00504a",
+                        "inverse-surface": "#2d3130"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "container-max": "1280px",
+                        "section-padding": "80px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "display": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+
+    <!-- TopNavBar -->
+    <header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+        <nav class="flex justify-between items-center px-6 md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <div class="flex items-center gap-8">
+                <!-- Burger Button for Mobile -->
+                <button id="btn-mobile-menu" class="md:hidden text-primary p-1 hover:text-secondary transition-colors" aria-label="Buka menu navigasi">
+                    <span class="material-symbols-outlined text-[28px]">menu</span>
+                </button>
+                <a class="flex items-center gap-2" href="index.html" id="nav-brand-logo">
+                    <img alt="El Aziz Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <span class="font-display text-headline-md text-primary tracking-tight">El Aziz</span>
+                </a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="index.html" id="nav-link-home">Beranda</a>
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="catalog.html" id="nav-link-catalog">Katalog</a>
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="reseller.html" id="nav-link-reseller">Reseller</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="catalog.html" class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/30 focus-within:border-primary transition-all">
+                    <span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+                    <input class="bg-transparent border-none focus:ring-0 text-body-md placeholder:text-on-surface-variant/50 w-48" placeholder="Cari koko premium..." type="text" disabled>
+                </a>
+                <div class="flex items-center gap-3">
+                    <a href="catalog.html" class="p-2 text-on-surface-variant hover:text-primary transition-all" aria-label="Favorit"><span class="material-symbols-outlined">favorite</span></a>
+                    <button class="p-2 text-on-surface-variant hover:text-primary transition-all relative" aria-label="Keranjang Belanja">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="cart-badge absolute top-0 right-0 bg-secondary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+                    </button>
+                    <a href="reseller.html" class="p-2 text-on-surface-variant hover:text-primary transition-all" aria-label="Profil"><span class="material-symbols-outlined">person</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-container-max mx-auto px-6 md:px-margin-desktop py-8 md:py-12">
+        <!-- Breadcrumb -->
+        <nav class="flex items-center gap-2 mb-8 text-label-sm text-outline uppercase tracking-widest font-bold">
+            <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+            <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+            <a class="hover:text-primary transition-colors" href="catalog.html">Ibadah</a>
+            <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+            <span class="text-on-surface-variant">Koko Kurta Premium</span>
+        </nav>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 animate-fade-in">
+            <!-- Left: Image Gallery (Bento Style) -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="col-span-2 overflow-hidden rounded-xl border border-outline-variant/30 group">
+                        <img id="main-product-image" class="w-full aspect-[4/5] object-cover hover:scale-105 transition-transform duration-700 cursor-zoom-in" alt="Kurta Al-Fatih Linen Emerald" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn__YUhNuBrTuXZioeWjjRY1EE3Xm4LCFiJT0Xlei-uzyuuGdaNBxUjBZWvLIXjnXRTftF18FRjdu43M6Tz7R6lZZMIvLENOIS9nuDXMR5Yr87N6BwX5hm_14TsJNfdlXdhueJxc65q2rkwbJysnlYtLwbRtE3ohJAQm2KXtl1R2UlNZrwV1qcKK_ilb6yY9yAvwpoa5CpWnTY-2UFD5AkTAYz-xU1-7XKX_kspEJUkYTHVFuYIYFWl7OS70lQ_coZBskfuuw_oTY">
+                    </div>
+                    <div class="overflow-hidden rounded-xl border border-outline-variant/30 group border-primary">
+                        <img class="gallery-thumb w-full aspect-square object-cover hover:scale-105 transition-transform duration-700 cursor-pointer" alt="Detail Kancing Kurta Al-Fatih" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8gOKEPDNP-DyeVE-n7VMknwvhkwsZH-iqXCq_qjpiYA5Rcl0F0BPCxMYiJF8pw6evDRVaSVTPxCGFqxwWaZbQjld9LPLCgs5F3zRoy6ypm1MDXWSsebRxqxpu9Pdd2cHIwjiEG-flYcdlTks_FjvM6Lzdp3zXbXZ0S7BuYSE2aIecMT6EveZEYH3TASMU-ofqMMnRvbntDnDmrfNznyq18HrOhZ0ypvy6w8bgxgx8z-Zu8pgBI3onSRpJGYtBI9TNvkDSuRvIgoQ">
+                    </div>
+                    <div class="overflow-hidden rounded-xl border border-outline-variant/30 group">
+                        <img class="gallery-thumb w-full aspect-square object-cover hover:scale-105 transition-transform duration-700 cursor-pointer" alt="Lifestyle Kurta Al-Fatih" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6TzWuFvIyBI3-HRg2QX0_li2RlzoZEu39UcjSwNZXRq76oQ_LlK9wDS1xEMqS82ZHGrAKRQKclZJ0QGqCLmFUyf60mjRfzPOCzVDNZdkY17w_-y6t_VeGookEp5QcEvjXCmSNQV82-zde6Vgqvg41tWu8x9sF9J_W5z0_qXcPqUGX7wXwWYzSgSDe40YN7V72EazI-xs0F96pMLqBYAESDrXsKgplbt2DqzlLiT5IByCCwIlS3CPDbaeHE64XTxyLvmViLpjsLwo">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Product Info -->
+            <div class="lg:col-span-5 flex flex-col space-y-8">
+                <div class="space-y-2">
+                    <span class="inline-block bg-secondary/10 text-secondary px-3 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wider font-bold">Koleksi Ramadhan</span>
+                    <h1 class="font-display text-display text-primary leading-tight text-3xl font-semibold" id="product-title-header">Koko Kurta Premium Al-Fatih</h1>
+                    <div class="flex items-center gap-4 py-2">
+                        <div class="flex text-secondary">
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+                        </div>
+                        <span class="text-label-sm text-outline font-semibold">(128 Ulasan)</span>
+                    </div>
+                    <p class="font-display text-headline-lg text-primary text-2xl font-bold">Rp 450.000</p>
+                </div>
+                <div class="h-px bg-outline-variant/30 w-full"></div>
+                <!-- Size Selection -->
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="font-body-lg font-semibold text-on-surface">Pilih Ukuran</span>
+                        <button class="text-label-sm text-primary underline underline-offset-4 hover:text-secondary font-bold" onclick="alert('Panduan ukuran disimulasikan!')">Panduan Ukuran</button>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <label class="cursor-pointer">
+                            <input checked="" class="peer sr-only" name="size" type="radio">
+                            <span class="flex items-center justify-center w-12 h-12 rounded-xl border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary transition-all duration-200 font-bold">S</span>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input class="peer sr-only" name="size" type="radio">
+                            <span class="flex items-center justify-center w-12 h-12 rounded-xl border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary transition-all duration-200 font-bold">M</span>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input class="peer sr-only" name="size" type="radio">
+                            <span class="flex items-center justify-center w-12 h-12 rounded-xl border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary transition-all duration-200 font-bold">L</span>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input class="peer sr-only" name="size" type="radio">
+                            <span class="flex items-center justify-center w-12 h-12 rounded-xl border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary transition-all duration-200 font-bold">XL</span>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input class="peer sr-only" name="size" type="radio">
+                            <span class="flex items-center justify-center w-12 h-12 rounded-xl border border-outline-variant text-on-surface-variant peer-checked:bg-primary peer-checked:text-white peer-checked:border-primary transition-all duration-200 font-bold">XXL</span>
+                        </label>
+                    </div>
+                </div>
+                <!-- Description -->
+                <div class="space-y-4">
+                    <h3 class="font-body-lg font-semibold text-on-surface">Deskripsi Produk</h3>
+                    <p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Koko Kurta Al-Fatih dirancang khusus untuk kenyamanan ibadah dan tampilan elegan harian. Menggunakan material Linen Premium yang breathable dan menyerap keringat. Potongan Modern Fit memberikan kesan rapi namun tetap longgar sesuai kaidah berpakaian muslim.
+                    </p>
+                    <ul class="space-y-2 list-none p-0">
+                        <li class="flex items-center gap-3 text-on-surface-variant font-body-md">
+                            <span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+                            Bahan Linen Premium High-Grade
+                        </li>
+                        <li class="flex items-center gap-3 text-on-surface-variant font-body-md">
+                            <span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+                            Kancing Eksklusif Signature El Aziz
+                        </li>
+                        <li class="flex items-center gap-3 text-on-surface-variant font-body-md">
+                            <span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+                            Tekstur Kain Halus & Tidak Nerawang
+                        </li>
+                    </ul>
+                </div>
+                <!-- CTAs -->
+                <div class="space-y-4 pt-4">
+                    <!-- WhatsApp Order CTA -->
+                    <a class="w-full bg-primary hover:bg-primary-container text-white py-5 rounded-full font-body-lg font-bold flex items-center justify-center gap-3 transition-all transform active:scale-95 shadow-md" href="https://wa.me/6281234567890?text=Halo%20El%20Aziz%2C%20saya%20tertarik%20dengan%20Koko%20Kurta%20Premium%20Al-Fatih" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.512-2.96-2.626-.087-.115-.708-.941-.708-1.793 0-.852.449-1.271.608-1.442.159-.171.348-.214.464-.214.116 0 .232.001.333.006.109.004.258-.041.405.318.159.389.551 1.345.602 1.45.05.106.084.229.014.369-.07.139-.105.225-.211.347-.105.121-.219.267-.314.36-.106.104-.216.216-.094.425.122.209.544.896 1.168 1.452.802.713 1.476.935 1.684 1.041.209.105.331.087.454-.055.122-.141.523-.608.663-.815.14-.208.28-.175.474-.103.193.072 1.226.578 1.44.684.214.106.357.159.409.249.052.091.052.525-.092.93zM12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.66 1.434 5.168L2 22l4.982-1.309C8.384 21.521 10.122 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"></path></svg>
+                        Pesan via WhatsApp
+                    </a>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="btn-add-to-cart w-full bg-surface border border-primary text-primary hover:bg-primary/5 py-4 rounded-full font-label-sm uppercase tracking-widest flex items-center justify-center gap-2 transition-all font-bold" data-name="Koko Kurta Premium Al-Fatih" data-price="450000">
+                            <span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+                            Keranjang
+                        </button>
+                        <button class="w-full bg-surface border border-outline-variant text-on-surface-variant hover:bg-surface-container-low py-4 rounded-full font-label-sm uppercase tracking-widest flex items-center justify-center gap-2 transition-all font-bold" onclick="alert('Link dibagikan!')">
+                            <span class="material-symbols-outlined text-[20px]">share</span>
+                            Bagikan
+                        </button>
+                    </div>
+                </div>
+                <!-- Badges -->
+                <div class="grid grid-cols-3 gap-2 pt-4">
+                    <div class="flex flex-col items-center p-3 rounded-xl bg-surface-container-low text-center">
+                        <span class="material-symbols-outlined text-primary mb-1">local_shipping</span>
+                        <span class="text-[10px] font-semibold text-outline leading-tight">FREE SHIPPING<br>MIN. 500K</span>
+                    </div>
+                    <div class="flex flex-col items-center p-3 rounded-xl bg-surface-container-low text-center">
+                        <span class="material-symbols-outlined text-primary mb-1">verified_user</span>
+                        <span class="text-[10px] font-semibold text-outline leading-tight">PREMIUM<br>GUARANTEE</span>
+                    </div>
+                    <div class="flex flex-col items-center p-3 rounded-xl bg-surface-container-low text-center">
+                        <span class="material-symbols-outlined text-primary mb-1">published_with_changes</span>
+                        <span class="text-[10px] font-semibold text-outline leading-tight">7 DAYS<br>RETURN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Tabs -->
+        <div class="mt-24 space-y-12">
+            <div class="flex border-b border-outline-variant/30 overflow-x-auto whitespace-nowrap scrollbar-hide">
+                <button class="px-8 py-4 font-body-lg font-semibold text-primary border-b-2 border-primary">Detail Produk</button>
+                <button class="px-8 py-4 font-body-lg font-medium text-outline hover:text-primary transition-colors" onclick="alert('Informasi ukuran disimulasikan!')">Informasi Ukuran</button>
+                <button class="px-8 py-4 font-body-lg font-medium text-outline hover:text-primary transition-colors" onclick="alert('Ulasan pelanggan disimulasikan!')">Ulasan Pelanggan (128)</button>
+                <button class="px-8 py-4 font-body-lg font-medium text-outline hover:text-primary transition-colors" onclick="alert('Kebijakan pengiriman disimulasikan!')">Kebijakan Pengiriman</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 pattern-bg p-8 rounded-3xl">
+                <div class="space-y-6">
+                    <h4 class="font-headline-md text-primary text-xl font-bold">Keunggulan Al-Fatih Series</h4>
+                    <p class="text-on-surface-variant leading-relaxed">Dibuat dengan filosofi ketenangan dan kewibawaan. Warna Emerald Green yang dipilih melambangkan kedamaian dan merupakan warna yang dicintai dalam tradisi. Setiap jahitan diperiksa dengan teliti untuk memastikan durabilitas tinggi meski sering digunakan untuk aktivitas ibadah harian maupun formal.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center py-3 border-b border-outline-variant/30 text-sm">
+                        <span class="font-semibold text-on-surface">Material</span>
+                        <span class="text-on-surface-variant">Linen Premium Grade A</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3 border-b border-outline-variant/30 text-sm">
+                        <span class="font-semibold text-on-surface">Pola</span>
+                        <span class="text-on-surface-variant">Modern Kurta (Long back)</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3 border-b border-outline-variant/30 text-sm">
+                        <span class="font-semibold text-on-surface">Kerah</span>
+                        <span class="text-on-surface-variant">Mandarin Collar</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3 border-b border-outline-variant/30 text-sm">
+                        <span class="font-semibold text-on-surface">Warna</span>
+                        <span class="text-on-surface-variant">Emerald Green, Midnight Blue, Sandy Beige</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Products Section -->
+        <section class="mt-24 space-y-8 py-section-padding">
+            <div class="flex justify-between items-end">
+                <div class="space-y-2">
+                    <h2 class="font-display text-headline-lg text-primary text-2xl font-bold">Produk Terkait</h2>
+                    <p class="text-on-surface-variant">Lengkapi koleksi ibadah Anda dengan pilihan terbaik lainnya.</p>
+                </div>
+                <a class="text-primary font-semibold hover:text-secondary flex items-center gap-1 group" href="catalog.html">
+                    Lihat Semua 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+                <!-- Related Item 1 -->
+                <div class="group space-y-4 flex flex-col justify-between">
+                    <div class="aspect-[3/4] overflow-hidden rounded-2xl bg-surface-container relative">
+                        <a href="product-detail.html">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Koko Kurta Midnight Blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2vG_OG8zl8ICaTKqwvQmtupfEJ88SvCzJBms_PbAoeH6QUjzXC8BZE5meM1wCusc8KeejpcOtfgm5k_KFtlfAr-8ScgyySj_R5-0YAsDfx3x4tL4J6ey3upj5hvbbzuimkUQdAV8bP7HsqXwtIrJObiJ_AU9B0SpmYkaICT_SQHrqlWsYRtYQ1Za8U_K0zRWf29J-NvjZoKQhNMdXnVp6Z4h46cssM287G_6nvX_H2LqyiSWIAQtxYRZUjY0I0uy2h-Dbs_dwT4g">
+                        </a>
+                        <button class="absolute top-4 right-4 bg-white/80 backdrop-blur-md p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity hover:text-red-500" aria-label="Tambah ke favorit">
+                            <span class="material-symbols-outlined text-on-surface-variant">favorite</span>
+                        </button>
+                    </div>
+                    <div>
+                        <a href="product-detail.html">
+                            <h3 class="font-headline-md text-body-lg text-primary truncate text-base font-semibold">Koko Kurta Midnight Blue</h3>
+                        </a>
+                        <p class="text-secondary font-bold text-sm">Rp 450.000</p>
+                    </div>
+                </div>
+                <!-- Related Item 2 -->
+                <div class="group space-y-4 flex flex-col justify-between">
+                    <div class="aspect-[3/4] overflow-hidden rounded-2xl bg-surface-container relative">
+                        <a href="product-detail.html">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Sajadah Travel Silk Gold" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYAROROkoPvrrBfQp9ODCJz81eKLY6CENROEeJrKdzN3140dDct14Mo0nApk4CUQ8pY6or72WjuiWcGkDyyj2ze24jdWqodrDMt_TQQKWO1gLXvmi_7Sw7Eq3X9VHDPrxo2mX6sgmVKEn5YmVhB5Vs5q1zf3o23y77wk4XFzgAIf0V5GR4qX1W5uEuwX53ngLyZy3K0Ql_PQc_RQSV_QWtv3oYYFLua2_-jgeMWR1ycZZWD_bMNo9k2YWe1zCQsRysZrKeoqAo2kQ">
+                        </a>
+                        <button class="absolute top-4 right-4 bg-white/80 backdrop-blur-md p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity hover:text-red-500" aria-label="Tambah ke favorit">
+                            <span class="material-symbols-outlined text-on-surface-variant">favorite</span>
+                        </button>
+                    </div>
+                    <div>
+                        <a href="product-detail.html">
+                            <h3 class="font-headline-md text-body-lg text-primary truncate text-base font-semibold">Sajadah Travel Silk Gold</h3>
+                        </a>
+                        <p class="text-secondary font-bold text-sm">Rp 225.000</p>
+                    </div>
+                </div>
+                <!-- Related Item 3 -->
+                <div class="group space-y-4 flex flex-col justify-between">
+                    <div class="aspect-[3/4] overflow-hidden rounded-2xl bg-surface-container relative">
+                        <a href="product-detail.html">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Koko Kurta Sand Beige" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkZo4w9IckGLT5BZ8z9lOGoEyzVEZXcSZEkUZXXf50W3nxpeXsqQcoJ5XPU8UQDJWj-aiFEt8h6yyFJks7K-EfA2VvFfcdpfRqKwd6Uch3Ms_vo21HNl9H5n4zLenTPdS0gGiIVROIh0EpK1ujrXvX_83CLog-XBW62ta71Sw7TjJaww_gOCEzjeczm0rmZKIDbnnJqzEinmsYPAv0ctefxGalFWUjHM9tbwwhVlTkdtXHa9pMZyEXJWSsqg4EA15XiHgA-nK15XiHgA-nK15yk">
+                        </a>
+                        <button class="absolute top-4 right-4 bg-white/80 backdrop-blur-md p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity hover:text-red-500" aria-label="Tambah ke favorit">
+                            <span class="material-symbols-outlined text-on-surface-variant">favorite</span>
+                        </button>
+                    </div>
+                    <div>
+                        <a href="product-detail.html">
+                            <h3 class="font-headline-md text-body-lg text-primary truncate text-base font-semibold">Koko Kurta Sand Beige</h3>
+                        </a>
+                        <p class="text-secondary font-bold text-sm">Rp 450.000</p>
+                    </div>
+                </div>
+                <!-- Related Item 4 -->
+                <div class="group space-y-4 flex flex-col justify-between">
+                    <div class="aspect-[3/4] overflow-hidden rounded-2xl bg-surface-container relative">
+                        <a href="product-detail.html">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Peci Velvet Signature Black" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0OSAI-RzGygsKDxz0JtDe3yIAf0-bww9l9RV7cecb7OmCqMkFexEkjbIF_Bj9Tx1saXtMkUwxtSCfNt4E3xr5oyVmHMprYNvvFNWzBdq5IIYu8zKB4Ci1_DEQbkckoDFKv8AiAEk_lGKWZFLyttMLEJIzQUD6IigdYIOJj6eoB0FwfZ3M6ZzZVYg8YjVVnQKtd9XFJ1pO6BG1XuLfTm8mlfJY-ZI2WwqmyczpXuEjEF7wuwE6omwV4rGoMW4lq37cI3aQsVjKpVQ">
+                        </a>
+                        <button class="absolute top-4 right-4 bg-white/80 backdrop-blur-md p-2 rounded-full opacity-0 group-hover:opacity-100 transition-opacity hover:text-red-500" aria-label="Tambah ke favorit">
+                            <span class="material-symbols-outlined text-on-surface-variant">favorite</span>
+                        </button>
+                    </div>
+                    <div>
+                        <a href="product-detail.html">
+                            <h3 class="font-headline-md text-body-lg text-primary truncate text-base font-semibold">Peci Velvet Signature Black</h3>
+                        </a>
+                        <p class="text-secondary font-bold text-sm">Rp 120.000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant w-full py-section-padding">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-6 md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="space-y-6">
+                <a class="flex items-center gap-2" href="index.html">
+                    <img alt="El Aziz Logo" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <span class="font-display text-headline-md text-primary font-bold">El Aziz</span>
+                </a>
+                <p class="text-on-surface-variant text-body-md text-sm leading-relaxed">Premium Moslem Store yang menyediakan kebutuhan busana muslim berkualitas tinggi untuk keluarga modern di Indonesia.</p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Facebook"><span class="material-symbols-outlined">public</span></a>
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Instagram"><span class="material-symbols-outlined">language</span></a>
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Email"><span class="material-symbols-outlined">alternate_email</span></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Menu Utama</h4>
+                <ul class="space-y-3 text-on-surface-variant text-sm">
+                    <li><a class="hover:text-secondary transition-colors" href="index.html">Beranda</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="catalog.html">Katalog</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="reseller.html">Program Reseller</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Bantuan & Layanan</h4>
+                <ul class="space-y-3 text-on-surface-variant text-sm">
+                    <li><a class="hover:text-secondary transition-colors" href="reseller.html#benefits">Tentang Kami</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Hubungi Kami</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Kontak Kami</h4>
+                <ul class="space-y-4 text-on-surface-variant text-sm">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-secondary">location_on</span>
+                        <span>Jl. Premium Islamic No. 123, Jakarta Selatan</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">call</span>
+                        <span>+62 812 3456 7890</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">mail</span>
+                        <span>info@elazizmoslem.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="px-6 md:px-margin-desktop max-w-container-max mx-auto mt-16 pt-8 border-t border-outline-variant/30 text-center text-on-surface-variant text-sm">
+            <p>© 2024 El Aziz Moslem Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SideNavBar Mobile Drawer Overlay -->
+    <div class="fixed inset-0 bg-black/50 z-[60] opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" id="mobile-overlay"></div>
+    <div class="fixed left-0 top-0 h-screen w-72 bg-surface z-[70] transform -translate-x-full transition-transform duration-300 md:hidden flex flex-col shadow-2xl" id="side-nav">
+        <div class="p-6 border-b border-outline-variant">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <img alt="El Aziz Logo" class="h-8 w-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <h3 class="font-display text-headline-md text-primary leading-none font-bold">El Aziz</h3>
+                </div>
+                <button id="btn-close-sidenav" class="text-on-surface-variant p-1 hover:text-primary transition-colors" aria-label="Tutup menu">
+                    <span class="material-symbols-outlined text-[24px]">close</span>
+                </button>
+            </div>
+        </div>
+        <nav class="flex-1 py-6 overflow-y-auto">
+            <div class="flex flex-col gap-2">
+                <a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="index.html">
+                    <span class="material-symbols-outlined">home</span> Beranda
+                </a>
+                <a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="catalog.html">
+                    <span class="material-symbols-outlined">grid_view</span> Katalog Produk
+                </a>
+                <a class="flex items-center gap-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="reseller.html">
+                    <span class="material-symbols-outlined">group</span> Gabung Reseller
+                </a>
+            </div>
+        </nav>
+        <div class="p-6 border-t border-outline-variant">
+            <a class="w-full bg-[#25D366] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:shadow-lg transition-all" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+                WhatsApp Customer Service
+            </a>
+        </div>
+    </div>
+
+    <!-- Mini Bottom Nav for Mobile -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-surface/95 backdrop-blur-lg border-t border-outline-variant/30 z-50 flex justify-around items-center py-3 px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="index.html">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="catalog.html">
+            <span class="material-symbols-outlined">grid_view</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Katalog</span>
+        </a>
+        <button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100 relative">
+            <span class="material-symbols-outlined">shopping_cart</span>
+            <span class="cart-badge absolute -top-1 -right-2 bg-secondary text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Keranjang</span>
+        </button>
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="reseller.html">
+            <span class="material-symbols-outlined">group</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Reseller</span>
+        </a>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all group" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+        <span class="absolute right-full mr-4 bg-white text-on-background px-4 py-2 rounded-lg text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Hubungi Stylist</span>
+    </a>
+
+    <!-- Core JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>

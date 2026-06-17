@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>El Aziz Moslem Store | Premium Islamic Fashion & Accessories</title>
+    <meta name="description" content="Temukan busana muslim premium terbaik di El Aziz Moslem Store. Didesain secara eksklusif dengan kenyamanan maksimal untuk ibadah harian Anda.">
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN (for utility grid and spacing) -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005c55",
+                        "primary-container": "#0f766e",
+                        "on-primary": "#ffffff",
+                        "secondary": "#795900",
+                        "secondary-container": "#ffc641",
+                        "background": "#f7faf8",
+                        "on-background": "#181c1c",
+                        "surface": "#f7faf8",
+                        "surface-container-low": "#f1f4f3",
+                        "surface-container-high": "#e5e9e7",
+                        "on-surface-variant": "#3e4947",
+                        "outline-variant": "#bdc9c6",
+                        "on-primary-fixed-variant": "#00504a",
+                        "inverse-surface": "#2d3130"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "container-max": "1280px",
+                        "section-padding": "80px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "display": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom Style CSS (Variables, patterns, and animations) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+
+    <!-- TopNavBar -->
+    <header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+        <nav class="flex justify-between items-center px-6 md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <div class="flex items-center gap-8">
+                <!-- Burger Button for Mobile -->
+                <button id="btn-mobile-menu" class="md:hidden text-primary p-1 hover:text-secondary transition-colors" aria-label="Buka menu navigasi">
+                    <span class="material-symbols-outlined text-[28px]">menu</span>
+                </button>
+                <a class="flex items-center gap-2" href="index.html" id="nav-brand-logo">
+                    <img alt="El Aziz Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <span class="font-display text-headline-md text-primary tracking-tight">El Aziz</span>
+                </a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a class="text-secondary font-bold border-b-2 border-secondary font-body-md text-body-md transition-colors duration-300" href="index.html" id="nav-link-home">Beranda</a>
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="catalog.html" id="nav-link-catalog">Katalog</a>
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="reseller.html" id="nav-link-reseller">Reseller</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="catalog.html" class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/30 focus-within:border-primary transition-all">
+                    <span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+                    <input class="bg-transparent border-none focus:ring-0 text-body-md placeholder:text-on-surface-variant/50 w-48" placeholder="Cari busana premium..." type="text" disabled>
+                </a>
+                <div class="flex items-center gap-3">
+                    <a href="catalog.html" class="p-2 text-on-surface-variant hover:text-primary transition-all" aria-label="Favorit"><span class="material-symbols-outlined">favorite</span></a>
+                    <button class="p-2 text-on-surface-variant hover:text-primary transition-all relative" aria-label="Keranjang Belanja">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="cart-badge absolute top-0 right-0 bg-secondary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+                    </button>
+                    <a href="reseller.html" class="p-2 text-on-surface-variant hover:text-primary transition-all" aria-label="Profil"><span class="material-symbols-outlined">person</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[80vh] flex items-center overflow-hidden bg-surface-container-low">
+        <div class="absolute inset-0 islamic-pattern animate-fade-in"></div>
+        <div class="container mx-auto px-6 md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10 animate-fade-in">
+            <div class="space-y-8 animate-slide-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-background rounded-full">
+                    <span class="material-symbols-outlined text-sm text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    <span class="font-label-sm text-label-sm font-semibold text-primary">KOLEKSI RAMADHAN TERBARU</span>
+                </div>
+                <h1 class="font-display text-display leading-tight text-4xl lg:text-5xl" id="main-hero-title">Keanggunan dalam <br><span class="text-primary">Kesederhanaan</span></h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Temukan koleksi busana muslim premium yang memadukan tradisi dengan estetika modern. Kualitas terbaik untuk ibadah dan keseharian Anda.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="catalog.html" class="bg-primary text-on-primary px-10 py-4 rounded-xl font-label-sm text-body-md hover:bg-primary-container transition-all transform active:scale-95 shadow-lg shadow-primary/20 text-center" id="hero-btn-shop">Belanja Sekarang</a>
+                    <a href="catalog.html" class="border border-secondary text-secondary px-10 py-4 rounded-xl font-label-sm text-body-md hover:bg-secondary/5 transition-all transform active:scale-95 text-center" id="hero-btn-catalog">Lihat Katalog</a>
+                </div>
+            </div>
+            <div class="relative flex justify-end">
+                <div class="relative w-full aspect-[4/5] max-w-md rounded-2xl overflow-hidden border-8 border-white shadow-2xl rotate-2">
+                    <img class="w-full h-full object-cover" alt="Model menggunakan kurta premium hijau emerald" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpSSGk_7aRHFbNESvGMPTnFaRN7TTFcoT-k5SY0Yhsojq6d_uUMYrQIKfHSLcVKXsITwfYHvvB8c01-VO6gzl_T1dlTJy4QxuKLcGPpo7E6YCFrapFyL6pBISjqRm8NMY_90fu-06Ofp0hmAlimGWQVWoH8hHWygf-MilHH7O_qrWlhZ0Je4WABxG-fPta02j81mvyv130APmJ9umljc0ZC8tGD_hIj0LU_Qb2JskUXi5kCXEIr_0R1Ij06czdkImNkjkhdiUUrv4">
+                </div>
+                <div class="absolute -bottom-8 -left-8 w-48 h-48 rounded-2xl overflow-hidden border-4 border-white shadow-xl -rotate-6 hidden lg:block">
+                    <img class="w-full h-full object-cover" alt="Detail bahan linen sutra emas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRu6apYLyoXQN6CWbaL1bMyJSuTN5zDpSjlNEJbp9KERcAd69MsvpsoBFlZrpiKxiuJPlY1TQPb3IgIeENy72sJ6MibojCgfrlZKw4mwGeM4ggcAOGz8S8PHukcda1YwNsQDeMWkvoIYa2m83IDDTsILwbdSPJ0VrFvZntxel6oRXYyqz0qYtFSutLJlHJMIxLVdlwYslYMa6V9YHNzqG6OlY7Ag1bLOD4AqMmn_x8quqNxQyjKH6jMpbU6PasaJNLJoGhKUlxOwc">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="py-section-padding px-6 md:px-margin-desktop max-w-container-max mx-auto scroll-animate">
+        <div class="text-center mb-16">
+            <h2 class="font-headline-lg text-headline-lg mb-4 text-primary" id="categories-title">Kategori Pilihan</h2>
+            <p class="text-on-surface-variant">Pilih koleksi terbaik untuk seluruh anggota keluarga</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <!-- Pria -->
+            <a class="group relative aspect-[3/4] rounded-2xl overflow-hidden shadow-sm" href="catalog.html">
+                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Koko Kurta Pria" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzgnlaxG-re8ZFqGxw5169-BhcBus33_jNNU1zXKX04Uh5ZD6ZYJMa6EmR_bsOHCFlvrGb420UeH2uS2nMwqRt7wHdxvP2evPaWHSLnRNGBL1DD2sRTsRTuMEsBAcY0FeB3AKtyZ5SukgXwXLDhcGh8Y6y0xCyK2uEkr74UNh_kNexirz6fZwiMTxz1JuBquIfY317P8SYPdC-ZOkCYkOtdPUTGESUjzVMoeZ_MrjHmh1SNaSbG0M4NpjGCzA9j_gcLejZGiNHwmY">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+                    <h3 class="font-headline-md text-white text-xl">Pria</h3>
+                    <p class="text-white/80 text-sm">Koko & Kurta Premium</p>
+                </div>
+            </a>
+            <!-- Wanita -->
+            <a class="group relative aspect-[3/4] rounded-2xl overflow-hidden shadow-sm" href="catalog.html">
+                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Abaya Gamis Wanita" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKcotX1ECi6_4vKlcRyUTWVxZAVDeAKPwJinWoXCW_pdb4YbpsQrZr2IvU6tH9OxqI4CK-Ypxmk19HOYgzDbDk5N9WacLWDRJ9fztBspXfIblMvNO-lA-6wP7wvYJyQhX1AfoWCh-zxbWnlgMW00tb0Q-yZ_wYdRSzr_sY-IS0CY6l3VooRQ4gmSUXnNC5bDLen750QL5ehuFRV8I_U5awKGwJMXsLKCojpWQ23UPw5QNeVG0FYo42ckba64Xqze3wkKcYXXhD6Bw">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+                    <h3 class="font-headline-md text-white text-xl">Wanita</h3>
+                    <p class="text-white/80 text-sm">Gamis & Abaya Cantik</p>
+                </div>
+            </a>
+            <!-- Anak -->
+            <a class="group relative aspect-[3/4] rounded-2xl overflow-hidden shadow-sm" href="catalog.html">
+                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Busana Anak" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgv5k2UdTIK7LmspvBf3l2t_MjSjiNLIyPWRAzElR-ikCAO-CNLEIhovFCaUNO8k_5Z_Mtbqr9nHy-7bkESC6AARlk4ydHVubk-A4QLLAaMAaAi3q8ddW11n8z36AB8fFQSbw_aUxe1GuPE3v0guSVpr2iZXGJpgaR6SFsK7coD4MbfQrHjyefGKRAZcGB1vlN-cNIaSJaO8XwjZmjs1esiYKmQhLl2Ngu892A2whlmX2Z4jX38YmSDdktpP_VfCkTV1RNdCU29X0">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+                    <h3 class="font-headline-md text-white text-xl">Anak (2+ Thn)</h3>
+                    <p class="text-white/80 text-sm">Nyaman & Ceria</p>
+                </div>
+            </a>
+            <!-- Ibadah -->
+            <a class="group relative aspect-[3/4] rounded-2xl overflow-hidden shadow-sm" href="catalog.html">
+                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Perlengkapan Ibadah" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlqhVeiwq3rLzRpNNA2e9rwEyl5CeHKvQbYNL7Wu2dlLZvGVf3R2UCtfAUaqVRg6AFdKRW1n6oeJJVFBv4P1wsWq3BmdDS_SCF0s6mXaVkyeRaM9Wm1_ZgU_WDRxWzEG-TDkfAsEPETpWoVbufdCV_SJWkoCUZjOs7hz0ekob-cK7qvmvRtGJDdiLJy9s5wAXuZzwlC8WhuugMMFAzU3CotfAvF6LqPmy702bq5rvcoNmhuwC-gArMr0mDz-wS2BJY9NvWBMFKzOA">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
+                    <h3 class="font-headline-md text-white text-xl">Ibadah</h3>
+                    <p class="text-white/80 text-sm">Sajadah & Perlengkapan</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="bg-surface-container-low py-section-padding">
+        <div class="px-6 md:px-margin-desktop max-w-container-max mx-auto scroll-animate">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="font-headline-lg text-headline-lg text-primary" id="bestseller-title">Produk Terlaris</h2>
+                    <p class="text-on-surface-variant">Koleksi favorit pelanggan bulan ini</p>
+                </div>
+                <a class="text-secondary font-label-sm border-b border-secondary pb-1 hover:opacity-70 transition-all font-semibold" href="catalog.html">Lihat Semua</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                <!-- Product 1 -->
+                <div class="group bg-surface rounded-xl overflow-hidden border border-outline-variant/30 product-card-shadow flex flex-col justify-between">
+                    <div class="relative aspect-[3/4] overflow-hidden">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Koko Al-Fatih Linen Navy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhM26ooZwqB6Z8CNKm9iv5BJgXDIh4yuWvuSU7NqPazIgS2hxwy7ELOoYZjdIlnwUc48-jFZ-PFwjElnrZ1jGOjMiCvWSOOGPTvHGW7Ewb_G25ebQl3H7o3yR7FtqN6pg0kh-ViF5za6kNIEkmJ1dTsbtofgZi97xKr_J1vhOPBo0iKtCpTNxOwjQgwXP-y457ldSWeu0uVZV9tVxRYL_AH8PIw9qSgWAJkw_uUjbP2Iy_s0UgAmzDWktDVcuT3wo_I6snTP0bQnI">
+                        <div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 rounded-full text-[10px] font-bold">BEST SELLER</div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Pria</p>
+                        <h4 class="font-headline-md text-lg mb-2 font-semibold">Koko Al-Fatih Linen Navy</h4>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="text-primary font-bold text-lg">Rp 349.000</span>
+                            <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Koko Al-Fatih Linen Navy" data-price="349000" aria-label="Tambah Koko Al-Fatih Linen Navy ke keranjang">
+                                <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="group bg-surface rounded-xl overflow-hidden border border-outline-variant/30 product-card-shadow flex flex-col justify-between">
+                    <div class="relative aspect-[3/4] overflow-hidden">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Sajadah Travel Velvet Rose" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZkkktY8f-WK-yiei-5Zj_GcJfPaoA7wTv0X3n_1yX6ff9hRwM7lVYqZIGdmcCuyJ6cJGTB130bVPqggV4cDEEBRX0rBKrOmFeqoKr96QJeTFrtFlZooOhH4fVLGo09e6T92qNqm3jxOgJa6RN7OG9oHx0kipJSqmz8TFNT_RO5d098L9woXPQ4X01OECDFWVIO74RBRiqHbNDMlQR4HmGxVyI6kFO3Pbh4hP0sfFA8KWBnF8uzd5sD5Lv0-fwgpl6jjPSkIz1rLw">
+                    </div>
+                    <div class="p-6">
+                        <p class="text-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Ibadah</p>
+                        <h4 class="font-headline-md text-lg mb-2 font-semibold">Sajadah Travel Velvet Rose</h4>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="text-primary font-bold text-lg">Rp 185.000</span>
+                            <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Sajadah Travel Velvet Rose" data-price="185000" aria-label="Tambah Sajadah Travel Velvet Rose ke keranjang">
+                                <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="group bg-surface rounded-xl overflow-hidden border border-outline-variant/30 product-card-shadow flex flex-col justify-between">
+                    <div class="relative aspect-[3/4] overflow-hidden">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Abaya Khadijah Silk Pearl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFGJQFTZZfsydYM7Jc7maeWxVG-fVE-LAD4sNPMFpo-nXpiv4GStuRytFWzineRiXJjIbAq4RuhRry2qBzLOEZlmauI2dqpLdMVMk7DpllkECC76xu5AYduogeMHUaCmswI6C2kX08uZhI1H27bc6DajHEKRrRRwRxa0VuTnRPeBuwTAsDGWkTxCNfSOlkfHq4qqNnArUmHu4xlETf3KuFHqZeKDigxoYbdD5Q0AAGNWIcYuPU9cW0rAtCG-vQ-ShUlt53-obIGM4">
+                        <div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-[10px] font-bold">PREMIUM</div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Wanita</p>
+                        <h4 class="font-headline-md text-lg mb-2 font-semibold">Abaya Khadijah Silk Pearl</h4>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="text-primary font-bold text-lg">Rp 799.000</span>
+                            <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Abaya Khadijah Silk Pearl" data-price="799000" aria-label="Tambah Abaya Khadijah Silk Pearl ke keranjang">
+                                <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="group bg-surface rounded-xl overflow-hidden border border-outline-variant/30 product-card-shadow flex flex-col justify-between">
+                    <div class="relative aspect-[3/4] overflow-hidden">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" alt="Set Koko Anak Umar Gray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCuSB846K8-9vOHeRYngBEn8E_y6IsadrmzTtxWT4syY5NBTHTy9Gp_OAp65nGML_JXejVLeNzBTkR3dAi8SuEiyQ1rTXHQOgoDrsEDj_dADsE5eJj1UbY7HiIRydY0QDfs7ZAtQgwyjLSA_GDdgefplNHbSkZ9nVKgs3AGRXDGSGECIFiSK3ubAeo1_pL1mrPBEceBebX7YBbftg4g9dNlTrf--3jXMDPefOTH2qZo6H-QVctPiwJMIUo_TyIDXjdH6CWtTsU8-8">
+                    </div>
+                    <div class="p-6">
+                        <p class="text-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Anak</p>
+                        <h4 class="font-headline-md text-lg mb-2 font-semibold">Set Koko Anak Umar Gray</h4>
+                        <div class="flex justify-between items-center mt-4">
+                            <span class="text-primary font-bold text-lg">Rp 225.000</span>
+                            <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Set Koko Anak Umar Gray" data-price="225000" aria-label="Tambah Set Koko Anak Umar Gray ke keranjang">
+                                <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Advantages -->
+    <section class="py-section-padding px-6 md:px-margin-desktop max-w-container-max mx-auto scroll-animate">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="flex flex-col items-center text-center space-y-4 p-8 border border-outline-variant/30 rounded-2xl">
+                <div class="w-16 h-16 bg-primary/10 flex items-center justify-center rounded-full text-primary">
+                    <span class="material-symbols-outlined text-[32px]">high_quality</span>
+                </div>
+                <h3 class="font-headline-md text-xl font-semibold">Kualitas Premium</h3>
+                <p class="text-on-surface-variant text-sm leading-relaxed">Setiap produk melalui kontrol kualitas ketat untuk memastikan bahan terbaik dan jahitan rapi.</p>
+            </div>
+            <div class="flex flex-col items-center text-center space-y-4 p-8 border border-outline-variant/30 rounded-2xl">
+                <div class="w-16 h-16 bg-secondary/10 flex items-center justify-center rounded-full text-secondary">
+                    <span class="material-symbols-outlined text-[32px]">local_shipping</span>
+                </div>
+                <h3 class="font-headline-md text-xl font-semibold">Pengiriman Cepat</h3>
+                <p class="text-on-surface-variant text-sm leading-relaxed">Layanan pengiriman terpercaya ke seluruh Indonesia dengan pengemasan yang aman dan mewah.</p>
+            </div>
+            <div class="flex flex-col items-center text-center space-y-4 p-8 border border-outline-variant/30 rounded-2xl">
+                <div class="w-16 h-16 bg-primary/10 flex items-center justify-center rounded-full text-primary">
+                    <span class="material-symbols-outlined text-[32px]">support_agent</span>
+                </div>
+                <h3 class="font-headline-md text-xl font-semibold">Pelayanan Ramah</h3>
+                <p class="text-on-surface-variant text-sm leading-relaxed">Tim Customer Service kami siap membantu Anda memilih produk yang tepat dengan respons cepat.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-section-padding bg-surface-container">
+        <div class="px-6 md:px-margin-desktop max-w-container-max mx-auto scroll-animate">
+            <h2 class="font-headline-lg text-headline-lg text-center mb-16 text-primary" id="testimonials-title">Apa Kata Mereka?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <div class="md:col-span-2 bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+                    <div>
+                        <div class="flex gap-1 text-secondary mb-4">
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        </div>
+                        <p class="font-body-lg text-lg italic mb-6 leading-relaxed">"Bahannya sangat adem dan premium. Jahitannya benar-benar rapi, beda dengan toko lain. Sangat recommended untuk acara formal maupun harian."</p>
+                    </div>
+                    <div class="flex items-center gap-4 mt-6">
+                        <div class="w-12 h-12 rounded-full bg-secondary/10 overflow-hidden">
+                            <img alt="Manusia" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFYGlWZy5mty1caWdbm-xMZaqHHbxFzn5SvFmW3xs68BXy9Mx2H9mozGsbtvnGiDoIzQvS66ED-dVhUEFa3hZXnJ206wzUckOVxf6m9BEksTHY7s-l2M8AdbqsOQc2TVwhDXwmT4jCoEetdr_dfxE77SBpA2eQmt6K8Ptjn8QkJYa6LfbuZ4lal8DXMmpYuebWwxXpdc_EWCOctc7Y3dVJQysm8JIAMIFvVb-nGGzfvbf03OF9tu8i84_od5WhXsIf1GcxJcVq7YE">
+                        </div>
+                        <div>
+                            <p class="font-bold">Ahmad Fauzi</p>
+                            <p class="text-sm text-on-surface-variant">Customer Loyal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-primary p-8 rounded-2xl shadow-lg flex flex-col justify-between text-on-primary">
+                    <span class="material-symbols-outlined text-4xl mb-4 text-secondary">format_quote</span>
+                    <p class="font-body-md text-base mb-8 leading-relaxed">"Pengiriman cepat sekali, packaging-nya eksklusif banget. Cocok buat kado keluarga!"</p>
+                    <div>
+                        <p class="font-bold">Siti Aminah</p>
+                        <p class="text-sm opacity-80">Ibu Rumah Tangga</p>
+                    </div>
+                </div>
+                <div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/30">
+                    <div class="flex gap-1 text-secondary mb-4">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="font-body-md mb-6 leading-relaxed">"Gamisnya pas di badan, warnanya sesuai dengan foto. Adminnya ramah banget bantu pilih size."</p>
+                    <p class="font-bold">Rina Kartika</p>
+                </div>
+                <div class="md:col-span-2 bg-primary/10 p-8 rounded-2xl shadow-sm text-primary">
+                    <div class="flex flex-col lg:flex-row items-center gap-6">
+                        <div class="flex-1">
+                            <p class="font-headline-md text-xl font-bold mb-4">Dapatkan Diskon Spesial!</p>
+                            <p class="mb-6 text-on-surface-variant text-sm">Daftar newsletter kami dan jadilah yang pertama tahu tentang koleksi baru dan promo eksklusif.</p>
+                            <form class="flex gap-2" onsubmit="event.preventDefault(); alert('Terima kasih telah mendaftar newsletter kami!'); this.reset();">
+                                <input class="flex-1 bg-white border-none rounded-lg px-4 py-2 text-on-background focus:ring-2 focus:ring-primary transition-all text-sm" placeholder="Email Anda" type="email" required>
+                                <button class="bg-primary text-white px-6 py-2 rounded-lg font-bold text-sm hover:bg-primary-container transition-all">Daftar</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Primary CTA Section -->
+    <section class="py-section-padding px-6 md:px-margin-desktop text-center relative overflow-hidden">
+        <div class="absolute inset-0 islamic-pattern opacity-10"></div>
+        <div class="max-w-3xl mx-auto relative z-10 scroll-animate">
+            <h2 class="font-display text-headline-lg text-3xl mb-6">Butuh Bantuan Memilih?</h2>
+            <p class="text-body-lg text-on-surface-variant mb-10">Konsultasikan kebutuhan busana muslim Anda dengan stylist kami melalui WhatsApp. Kami siap melayani Anda dengan sepenuh hati.</p>
+            <a class="inline-flex items-center gap-3 bg-[#25D366] text-white px-12 py-5 rounded-full font-bold text-lg hover:shadow-xl hover:scale-105 transition-all shadow-lg" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+                </svg>
+                Stylist via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant w-full py-section-padding">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-6 md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="space-y-6">
+                <a class="flex items-center gap-2" href="index.html">
+                    <img alt="El Aziz Logo" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <span class="font-display text-headline-md text-primary font-bold">El Aziz</span>
+                </a>
+                <p class="text-on-surface-variant text-body-md text-sm leading-relaxed">Premium Moslem Store yang menyediakan kebutuhan busana muslim berkualitas tinggi untuk keluarga modern di Indonesia.</p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Facebook"><span class="material-symbols-outlined">public</span></a>
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Instagram"><span class="material-symbols-outlined">language</span></a>
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Email"><span class="material-symbols-outlined">alternate_email</span></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Menu Utama</h4>
+                <ul class="space-y-3 text-on-surface-variant text-sm">
+                    <li><a class="hover:text-secondary transition-colors" href="index.html">Beranda</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="catalog.html">Katalog</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="reseller.html">Program Reseller</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Bantuan & Layanan</h4>
+                <ul class="space-y-3 text-on-surface-variant text-sm">
+                    <li><a class="hover:text-secondary transition-colors" href="reseller.html#benefits">Tentang Kami</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#daftar">Hubungi Kami</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Kontak Kami</h4>
+                <ul class="space-y-4 text-on-surface-variant text-sm">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-secondary">location_on</span>
+                        <span>Jl. Premium Islamic No. 123, Jakarta Selatan</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">call</span>
+                        <span>+62 812 3456 7890</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">mail</span>
+                        <span>info@elazizmoslem.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="px-6 md:px-margin-desktop max-w-container-max mx-auto mt-16 pt-8 border-t border-outline-variant/30 text-center text-on-surface-variant text-sm">
+            <p>© 2024 El Aziz Moslem Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SideNavBar Mobile Drawer Overlay -->
+    <div class="fixed inset-0 bg-black/50 z-[60] opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" id="mobile-overlay"></div>
+    <div class="fixed left-0 top-0 h-screen w-72 bg-surface z-[70] transform -translate-x-full transition-transform duration-300 md:hidden flex flex-col shadow-2xl" id="side-nav">
+        <div class="p-6 border-b border-outline-variant">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <img alt="El Aziz Logo" class="h-8 w-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <h3 class="font-display text-headline-md text-primary leading-none font-bold">El Aziz</h3>
+                </div>
+                <button id="btn-close-sidenav" class="text-on-surface-variant p-1 hover:text-primary transition-colors" aria-label="Tutup menu">
+                    <span class="material-symbols-outlined text-[24px]">close</span>
+                </button>
+            </div>
+        </div>
+        <nav class="flex-1 py-6 overflow-y-auto">
+            <div class="flex flex-col gap-2">
+                <a class="flex items-center gap-4 px-6 py-4 bg-primary/10 text-primary font-bold mx-4 rounded-xl" href="index.html">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span> Beranda
+                </a>
+                <a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="catalog.html">
+                    <span class="material-symbols-outlined">grid_view</span> Katalog Produk
+                </a>
+                <a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="reseller.html">
+                    <span class="material-symbols-outlined">group</span> Gabung Reseller
+                </a>
+            </div>
+        </nav>
+        <div class="p-6 border-t border-outline-variant">
+            <a class="w-full bg-[#25D366] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:shadow-lg transition-all" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+                WhatsApp Customer Service
+            </a>
+        </div>
+    </div>
+
+    <!-- Mini Bottom Nav for Mobile -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-surface/95 backdrop-blur-lg border-t border-outline-variant/30 z-50 flex justify-around items-center py-3 px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+        <a class="flex flex-col items-center gap-1 text-primary" href="index.html">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="catalog.html">
+            <span class="material-symbols-outlined">grid_view</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Katalog</span>
+        </a>
+        <button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100 relative">
+            <span class="material-symbols-outlined">shopping_cart</span>
+            <span class="cart-badge absolute -top-1 -right-2 bg-secondary text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Keranjang</span>
+        </button>
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="reseller.html">
+            <span class="material-symbols-outlined">group</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Reseller</span>
+        </a>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all group" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+        <span class="absolute right-full mr-4 bg-white text-on-background px-4 py-2 rounded-lg text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Hubungi Stylist</span>
+    </a>
+
+    <!-- Core JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Katalog Produk | El Aziz Moslem Store</title>
+    <meta name="description" content="Jelajahi koleksi lengkap busana muslim premium El Aziz. Kurta linen, abaya sutra, sajadah beludru, dan perlengkapan ibadah terbaik.">
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#005c55",
+                        "primary-container": "#0f766e",
+                        "on-primary": "#ffffff",
+                        "secondary": "#795900",
+                        "secondary-container": "#ffc641",
+                        "background": "#f7faf8",
+                        "on-background": "#181c1c",
+                        "surface": "#f7faf8",
+                        "surface-container-low": "#f1f4f3",
+                        "surface-container-high": "#e5e9e7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#3e4947",
+                        "outline-variant": "#bdc9c6",
+                        "on-primary-fixed-variant": "#00504a",
+                        "inverse-surface": "#2d3130"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "container-max": "1280px",
+                        "section-padding": "80px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "display": ["Libre Caslon Text"],
+                        "headline-md": ["Libre Caslon Text"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+
+    <!-- TopNavBar -->
+    <header class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+        <nav class="flex justify-between items-center px-6 md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <div class="flex items-center gap-8">
+                <!-- Burger Button for Mobile -->
+                <button id="btn-mobile-menu" class="md:hidden text-primary p-1 hover:text-secondary transition-colors" aria-label="Buka menu navigasi">
+                    <span class="material-symbols-outlined text-[28px]">menu</span>
+                </button>
+                <a class="flex items-center gap-2" href="index.html" id="nav-brand-logo">
+                    <img alt="El Aziz Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <span class="font-display text-headline-md text-primary tracking-tight">El Aziz</span>
+                </a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="index.html" id="nav-link-home">Beranda</a>
+                    <a class="text-secondary font-bold border-b-2 border-secondary font-body-md text-body-md transition-colors duration-300" href="catalog.html" id="nav-link-catalog">Katalog</a>
+                    <a class="text-on-surface-variant hover:text-secondary font-body-md text-body-md transition-colors duration-300" href="reseller.html" id="nav-link-reseller">Reseller</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="hidden lg:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/30 focus-within:border-primary transition-all">
+                    <span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+                    <!-- Simple catalog search linked directly to app.js -->
+                    <input id="catalog-search" class="bg-transparent border-none focus:ring-0 text-body-md placeholder:text-on-surface-variant/50 w-48" placeholder="Cari produk..." type="text">
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="catalog.html" class="p-2 text-on-surface-variant hover:text-primary transition-all" aria-label="Favorit"><span class="material-symbols-outlined">favorite</span></a>
+                    <button class="p-2 text-on-surface-variant hover:text-primary transition-all relative" aria-label="Keranjang Belanja">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span class="cart-badge absolute top-0 right-0 bg-secondary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+                    </button>
+                    <a href="reseller.html" class="p-2 text-on-surface-variant hover:text-primary transition-all" aria-label="Profil"><span class="material-symbols-outlined">person</span></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-container-max mx-auto px-6 md:px-margin-desktop py-12 relative">
+        <div class="absolute inset-0 pattern-overlay pointer-events-none"></div>
+        <header class="mb-12 animate-fade-in">
+            <h1 class="font-display text-display text-primary text-4xl mb-4" id="catalog-header-title">Koleksi Eksklusif</h1>
+            <p class="font-body-lg text-on-surface-variant max-w-2xl">Temukan kesempurnaan dalam kesederhanaan. Koleksi busana muslim premium kami dirancang untuk menghadirkan kenyamanan dan keanggunan dalam setiap langkah ibadah Anda.</p>
+        </header>
+
+        <div class="flex flex-col lg:flex-row gap-gutter">
+            <!-- Filters Sidebar -->
+            <aside class="w-full lg:w-64 space-y-8 animate-fade-in">
+                <!-- Mobile Search -->
+                <div class="relative lg:hidden">
+                    <input id="mobile-catalog-search" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-body-md focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Cari produk..." type="text" oninput="document.getElementById('catalog-search').value = this.value; document.getElementById('catalog-search').dispatchEvent(new Event('input'));">
+                    <span class="material-symbols-outlined absolute right-4 top-3 text-outline">search</span>
+                </div>
+                <!-- Categories -->
+                <div>
+                    <h3 class="font-label-sm text-label-sm text-outline uppercase mb-4 tracking-widest font-bold">Kategori</h3>
+                    <div class="space-y-2">
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input checked="" class="rounded border-outline-variant text-primary focus:ring-primary" type="checkbox" onchange="alert('Filter kategori disimulasikan!')">
+                            <span class="text-body-md group-hover:text-primary transition-colors">Semua Produk</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-outline-variant text-primary focus:ring-primary" type="checkbox" onchange="alert('Filter kategori disimulasikan!')">
+                            <span class="text-body-md group-hover:text-primary transition-colors">Pria</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-outline-variant text-primary focus:ring-primary" type="checkbox" onchange="alert('Filter kategori disimulasikan!')">
+                            <span class="text-body-md group-hover:text-primary transition-colors">Wanita</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-outline-variant text-primary focus:ring-primary" type="checkbox" onchange="alert('Filter kategori disimulasikan!')">
+                            <span class="text-body-md group-hover:text-primary transition-colors">Anak</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-outline-variant text-primary focus:ring-primary" type="checkbox" onchange="alert('Filter kategori disimulasikan!')">
+                            <span class="text-body-md group-hover:text-primary transition-colors">Ibadah</span>
+                        </label>
+                    </div>
+                </div>
+                <!-- Size Filter -->
+                <div>
+                    <h3 class="font-label-sm text-label-sm text-outline uppercase mb-4 tracking-widest font-bold">Ukuran</h3>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button class="py-2 border border-outline-variant rounded-lg text-label-sm hover:border-secondary hover:text-secondary transition-all" onclick="alert('Filter ukuran disimulasikan!')">S</button>
+                        <button class="py-2 border border-outline-variant rounded-lg text-label-sm bg-primary text-white border-primary" onclick="alert('Filter ukuran disimulasikan!')">M</button>
+                        <button class="py-2 border border-outline-variant rounded-lg text-label-sm hover:border-secondary hover:text-secondary transition-all" onclick="alert('Filter ukuran disimulasikan!')">L</button>
+                        <button class="py-2 border border-outline-variant rounded-lg text-label-sm hover:border-secondary hover:text-secondary transition-all" onclick="alert('Filter ukuran disimulasikan!')">XL</button>
+                        <button class="py-2 border border-outline-variant rounded-lg text-label-sm hover:border-secondary hover:text-secondary transition-all" onclick="alert('Filter ukuran disimulasikan!')">XXL</button>
+                    </div>
+                </div>
+                <!-- Age Filter (Kids) -->
+                <div>
+                    <h3 class="font-label-sm text-label-sm text-outline uppercase mb-4 tracking-widest font-bold">Usia (Anak)</h3>
+                    <select class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 text-body-md outline-none" onchange="alert('Filter usia disimulasikan!')">
+                        <option>Semua Usia</option>
+                        <option>2 - 4 Tahun</option>
+                        <option>5 - 8 Tahun</option>
+                        <option>9 - 12 Tahun</option>
+                    </select>
+                </div>
+                <!-- Price Range -->
+                <div>
+                    <h3 class="font-label-sm text-label-sm text-outline uppercase mb-4 tracking-widest font-bold">Rentang Harga</h3>
+                    <input class="w-full accent-primary mt-2" type="range" min="50000" max="2000000" step="50000" oninput="document.getElementById('price-val').textContent = parseInt(this.value).toLocaleString('id-ID')">
+                    <div class="flex justify-between mt-2 text-label-sm text-on-surface-variant font-semibold">
+                        <span>Min: Rp 50rb</span>
+                        <span>Maks: Rp <span id="price-val">2.000.000</span></span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <section class="flex-1 animate-fade-in">
+                <div class="flex justify-between items-center mb-8">
+                    <p class="text-body-md text-on-surface-variant">Menampilkan <span id="catalog-count-display" class="font-bold text-primary">6</span> produk</p>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-label-sm text-outline font-semibold">Urutkan:</span>
+                        <select class="bg-transparent border-none text-body-md font-semibold text-primary focus:ring-0 cursor-pointer">
+                            <option>Terpopuler</option>
+                            <option>Harga Terendah</option>
+                            <option>Harga Tertinggi</option>
+                            <option>Terbaru</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-gutter">
+                    
+                    <!-- Product Card 1 -->
+                    <div class="product-card-item group relative bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 flex flex-col h-full justify-between">
+                        <div class="relative overflow-hidden aspect-[3/4]">
+                            <a href="product-detail.html">
+                                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Kurta Al-Fatih Linen Emerald" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4hsfxfsnd2s_IU9tV0eTdC95j7_vZTDckiQMuqNGvtx-L7-V4twL9BTq5MbSj2uW07v1o93Cx3kuzBd9SBTjZDwprSBynDl55qMlop8wECvi9m_soZcHhcKIpQHX_DOCb-2RoziyaAfGBLEwCOw0EOhHmBnrGvsbrUBExt3jsxCBCbc7Lin-ut83ntDZQe5IFYAJ1JQwWgpgspIyyHNOv61jYr60FtLznCHUz6GdaPABGyZcvkD0LRDCuOgh_u8ZdzH-KRUFQ0OM">
+                            </a>
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-secondary text-white font-label-sm text-[10px] px-3 py-1 rounded-full shadow-lg font-bold">PREMIUM QUALITY</span>
+                            </div>
+                            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:text-red-500" aria-label="Tambah ke favorit">
+                                <span class="material-symbols-outlined text-primary">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <span class="product-category text-label-sm text-outline mb-2 font-bold">PRIA • KURTA</span>
+                            <a href="product-detail.html">
+                                <h3 class="product-title font-headline-md text-on-surface group-hover:text-primary transition-colors mb-2 font-semibold">Kurta Al-Fatih Linen Emerald</h3>
+                            </a>
+                            <div class="flex justify-between items-center mt-auto pt-4">
+                                <p class="text-primary font-bold text-headline-md text-lg">Rp 485.000</p>
+                                <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Kurta Al-Fatih Linen Emerald" data-price="485000" aria-label="Tambah Kurta Al-Fatih Linen Emerald ke keranjang">
+                                    <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card-item group relative bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 flex flex-col h-full justify-between">
+                        <div class="relative overflow-hidden aspect-[3/4]">
+                            <a href="product-detail.html">
+                                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Abaya Maryam Silk White" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeUeHydLePU79v0nwCAWXlgJr9fPMnZC1Z2wumxDwSyexkRDgeXZNgFQK1_R2odNDYyOuVYAanL5HrWmvk3PxU7Ix4n-6yQZdTEZh-zgtDABLAJ5ckh9LW4mLmJ5bLe16Ix5yYjjZuJPx_R9vfjZuyfrkPTGo5Euf2mBufNalEGEq_j1hMbdlkWIuRQyekrjVlYKiO56_TCC0eVAcOH6cLxUnzaanxwhmQCZZ5m8cP_PTHw7dqkOLIJmM48vCEcMPJIBPjn9eydKk">
+                            </a>
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-primary text-white font-label-sm text-[10px] px-3 py-1 rounded-full shadow-lg font-bold">LIMITED EDITION</span>
+                            </div>
+                            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:text-red-500" aria-label="Tambah ke favorit">
+                                <span class="material-symbols-outlined text-primary">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <span class="product-category text-label-sm text-outline mb-2 font-bold">WANITA • ABAYA</span>
+                            <a href="product-detail.html">
+                                <h3 class="product-title font-headline-md text-on-surface group-hover:text-primary transition-colors mb-2 font-semibold">Abaya Maryam Silk White</h3>
+                            </a>
+                            <div class="flex justify-between items-center mt-auto pt-4">
+                                <p class="text-primary font-bold text-headline-md text-lg">Rp 899.000</p>
+                                <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Abaya Maryam Silk White" data-price="899000" aria-label="Tambah Abaya Maryam Silk White ke keranjang">
+                                    <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card-item group relative bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 flex flex-col h-full justify-between">
+                        <div class="relative overflow-hidden aspect-[3/4]">
+                            <a href="product-detail.html">
+                                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Rehal Jati Ukir Eksklusif" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHKTa4a2YNUnkmWsEYHfVRjtFEyYhYjRr4dCedsZwmlr5lCHohmCNtG13oLyjNYsYOBY52dD-cx0oep1NM-tzYhyj6PxBLObqQ3TNLLP6vxSivI169qodp7mAGijqsI_1Li5bDZX78IpYinQr4pke_glL-fd1UTY2VAxpCDQCYhq7vQng1rpStZLl8ae7AhsV9Ku-VUSsk1BZAXl8jhJodGmcjYPPHCMg2dgTzxTHKWo87eEEHZR4GQ8nIaknupmATm1b8ykmcmjE">
+                            </a>
+                            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:text-red-500" aria-label="Tambah ke favorit">
+                                <span class="material-symbols-outlined text-primary">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <span class="product-category text-label-sm text-outline mb-2 font-bold">IBADAH • AKSESORIS</span>
+                            <a href="product-detail.html">
+                                <h3 class="product-title font-headline-md text-on-surface group-hover:text-primary transition-colors mb-2 font-semibold">Rehal Jati Ukir Eksklusif</h3>
+                            </a>
+                            <div class="flex justify-between items-center mt-auto pt-4">
+                                <p class="text-primary font-bold text-headline-md text-lg">Rp 325.000</p>
+                                <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Rehal Jati Ukir Eksklusif" data-price="325000" aria-label="Tambah Rehal Jati Ukir Eksklusif ke keranjang">
+                                    <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="product-card-item group relative bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 flex flex-col h-full justify-between">
+                        <div class="relative overflow-hidden aspect-[3/4]">
+                            <a href="product-detail.html">
+                                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Set Koko Anak Umar Navy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRQCg-97YrqAkgYwzmZZ_QbDJ03vCobKkPblczncSxqkEa-CpNjxYGXuDch1KGNDQ7xbxM50lmnlh4kUTrZMki9rIckImgBVvTZXl0nuF5EQGVkfCKETM6wKgfKY4SRLkj3WmIDfqphhpTDK1skxeo9f5RJ3jrlkUGMFgS3WCm9HLUZEKX4hGwqUmctQfbo6-1RBrMO5ZbtQ7lpE_b3M3o57HQw_JjMTvauPSCL_bOWjEvH4g-r-QB7Ws_BOQ5F-QufuTKNTNU0hE">
+                            </a>
+                            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:text-red-500" aria-label="Tambah ke favorit">
+                                <span class="material-symbols-outlined text-primary">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <span class="product-category text-label-sm text-outline mb-2 font-bold">ANAK • SETELAN</span>
+                            <a href="product-detail.html">
+                                <h3 class="product-title font-headline-md text-on-surface group-hover:text-primary transition-colors mb-2 font-semibold">Set Koko Anak Umar Navy</h3>
+                            </a>
+                            <div class="flex justify-between items-center mt-auto pt-4">
+                                <p class="text-primary font-bold text-headline-md text-lg">Rp 275.000</p>
+                                <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Set Koko Anak Umar Navy" data-price="275000" aria-label="Tambah Set Koko Anak Umar Navy ke keranjang">
+                                    <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="product-card-item group relative bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 flex flex-col h-full justify-between">
+                        <div class="relative overflow-hidden aspect-[3/4]">
+                            <a href="product-detail.html">
+                                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Sajadah Velvet Orthopedic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZPO6dfpcQYLO5hbnS42I7fO049f9x08ERUNnr6X9NT6S8NQUtQymKWGrSIL6txjsJew2y_Eaz_n-gWE91MUy09YJSgOuHYQT6s_ddk2busJ-TH2ajUYHRUPaahG7Gz7flfdogSSR2z1MXDSylMcaoRZ2cMxsD5FYkBXUMz5I-h4tWuM0izkWQc6W44mZ-M7pQHpqZLeIEA_nrbfdvUZ7PEWyRBYvG2n5T9EMuTK5A4v4CW18B-y3hO8qbXwKJA8kaN6p4kNludIU">
+                            </a>
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-red-500 text-white font-label-sm text-[10px] px-3 py-1 rounded-full shadow-lg font-bold">HOT DEAL</span>
+                            </div>
+                            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:text-red-500" aria-label="Tambah ke favorit">
+                                <span class="material-symbols-outlined text-primary">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <span class="product-category text-label-sm text-outline mb-2 font-bold">IBADAH • SAJADAH</span>
+                            <a href="product-detail.html">
+                                <h3 class="product-title font-headline-md text-on-surface group-hover:text-primary transition-colors mb-2 font-semibold">Sajadah Velvet Orthopedic</h3>
+                            </a>
+                            <div class="flex justify-between items-center mt-auto pt-4">
+                                <div class="flex flex-col">
+                                    <span class="text-xs text-outline line-through">Rp 550.000</span>
+                                    <p class="text-primary font-bold text-headline-md text-lg">Rp 395.000</p>
+                                </div>
+                                <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Sajadah Velvet Orthopedic" data-price="395000" aria-label="Tambah Sajadah Velvet Orthopedic ke keranjang">
+                                    <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="product-card-item group relative bg-surface-container-lowest border border-outline-variant/30 rounded-xl overflow-hidden hover:shadow-2xl transition-all duration-500 flex flex-col h-full justify-between">
+                        <div class="relative overflow-hidden aspect-[3/4]">
+                            <a href="product-detail.html">
+                                <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Tasbih Kayu Cendana 99" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9pYDIKfMTV3nsqYkKiBJol4x-yiDvP9wSH58qNLIHsMJ0NePENFbE9asIWqKSd55Uxfe8WTrkmnfFeWfSirot38w-88kBjuILiwafDu6HRS1UAOlwzJp7cS4ZM6uVk04Pyc-MvV_aAElOcE5MRREP3ibevY8X06lcyFNgcik7Qz-O0W_Wf3Thc8bxyCKvh301EJzA-Ga11tmUf62wOzNBtAetqHUo0rLMSmojtpPiAVtx1LQB6pJsxarvc-ZL6gIV7uMpSf1Qv-A">
+                            </a>
+                            <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 hover:text-red-500" aria-label="Tambah ke favorit">
+                                <span class="material-symbols-outlined text-primary">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-6 flex flex-col flex-1">
+                            <span class="product-category text-label-sm text-outline mb-2 font-bold">IBADAH • AKSESORIS</span>
+                            <a href="product-detail.html">
+                                <h3 class="product-title font-headline-md text-on-surface group-hover:text-primary transition-colors mb-2 font-semibold">Tasbih Kayu Cendana 99</h3>
+                            </a>
+                            <div class="flex justify-between items-center mt-auto pt-4">
+                                <p class="text-primary font-bold text-headline-md text-lg">Rp 175.000</p>
+                                <button class="btn-add-to-cart p-2 rounded-full bg-surface-container-high hover:bg-primary-container hover:text-white transition-colors" data-name="Tasbih Kayu Cendana 99" data-price="175000" aria-label="Tambah Tasbih Kayu Cendana 99 ke keranjang">
+                                    <span class="material-symbols-outlined text-primary hover:text-inherit">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Pagination -->
+                <div class="mt-16 flex justify-center space-x-2">
+                    <button class="w-12 h-12 flex items-center justify-center rounded-xl border border-outline-variant text-primary hover:bg-primary-container hover:border-primary transition-all hover:text-white" aria-label="Halaman Sebelumnya">
+                        <span class="material-symbols-outlined">chevron_left</span>
+                    </button>
+                    <button class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary text-white font-bold">1</button>
+                    <button class="w-12 h-12 flex items-center justify-center rounded-xl border border-outline-variant text-primary hover:bg-primary-container hover:border-primary transition-all hover:text-white" aria-label="Halaman 2">2</button>
+                    <button class="w-12 h-12 flex items-center justify-center rounded-xl border border-outline-variant text-primary hover:bg-primary-container hover:border-primary transition-all hover:text-white" aria-label="Halaman 3">3</button>
+                    <button class="w-12 h-12 flex items-center justify-center rounded-xl border border-outline-variant text-primary hover:bg-primary-container hover:border-primary transition-all hover:text-white" aria-label="Halaman Selanjutnya">
+                        <span class="material-symbols-outlined">chevron_right</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant w-full py-section-padding">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-6 md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="space-y-6">
+                <a class="flex items-center gap-2" href="index.html">
+                    <img alt="El Aziz Logo" class="h-10 w-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <span class="font-display text-headline-md text-primary font-bold">El Aziz</span>
+                </a>
+                <p class="text-on-surface-variant text-body-md text-sm leading-relaxed">Premium Moslem Store yang menyediakan kebutuhan busana muslim berkualitas tinggi untuk keluarga modern di Indonesia.</p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Facebook"><span class="material-symbols-outlined">public</span></a>
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Instagram"><span class="material-symbols-outlined">language</span></a>
+                    <a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#" aria-label="Email"><span class="material-symbols-outlined">alternate_email</span></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Menu Utama</h4>
+                <ul class="space-y-3 text-on-surface-variant text-sm">
+                    <li><a class="hover:text-secondary transition-colors" href="index.html">Beranda</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="catalog.html">Katalog</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="reseller.html">Program Reseller</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Bantuan & Layanan</h4>
+                <ul class="space-y-3 text-on-surface-variant text-sm">
+                    <li><a class="hover:text-secondary transition-colors" href="reseller.html#benefits">Tentang Kami</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Hubungi Kami</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Kontak Kami</h4>
+                <ul class="space-y-4 text-on-surface-variant text-sm">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-secondary">location_on</span>
+                        <span>Jl. Premium Islamic No. 123, Jakarta Selatan</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">call</span>
+                        <span>+62 812 3456 7890</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary">mail</span>
+                        <span>info@elazizmoslem.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="px-6 md:px-margin-desktop max-w-container-max mx-auto mt-16 pt-8 border-t border-outline-variant/30 text-center text-on-surface-variant text-sm">
+            <p>© 2024 El Aziz Moslem Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SideNavBar Mobile Drawer Overlay -->
+    <div class="fixed inset-0 bg-black/50 z-[60] opacity-0 pointer-events-none transition-opacity duration-300 md:hidden" id="mobile-overlay"></div>
+    <div class="fixed left-0 top-0 h-screen w-72 bg-surface z-[70] transform -translate-x-full transition-transform duration-300 md:hidden flex flex-col shadow-2xl" id="side-nav">
+        <div class="p-6 border-b border-outline-variant">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center gap-3">
+                    <img alt="El Aziz Logo" class="h-8 w-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAInx_Yi5uBPo83FicwGQxPU8hy7rTJuXFOurOySwhA-P9bylD1C24uYQhgLDkromWTLF8MlgUev2Su39f0g3g3YtO-5d93LXqbf74pzrJHbnoQ0SNr86wQPAexCbxE_bBVV5ra8GlisiOY1O9fYMSd2rZRwKzbMOl5zSgFzaxzEAVhlebOzx6LNFsUhJ3k7CI9zb3rJsI_qw7_5mD1Tva1dpFzSf1vZeqynzyPEw7AZA3FH9qpkmfzQ9_VZ9kg6k9DkGPOtTTp8-s">
+                    <h3 class="font-display text-headline-md text-primary leading-none font-bold">El Aziz</h3>
+                </div>
+                <button id="btn-close-sidenav" class="text-on-surface-variant p-1 hover:text-primary transition-colors" aria-label="Tutup menu">
+                    <span class="material-symbols-outlined text-[24px]">close</span>
+                </button>
+            </div>
+        </div>
+        <nav class="flex-1 py-6 overflow-y-auto">
+            <div class="flex flex-col gap-2">
+                <a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="index.html">
+                    <span class="material-symbols-outlined">home</span> Beranda
+                </a>
+                <a class="flex items-center gap-4 px-6 py-4 bg-primary/10 text-primary font-bold mx-4 rounded-xl" href="catalog.html">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span> Katalog Produk
+                </a>
+                <a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container/50 mx-4 rounded-xl transition-all" href="reseller.html">
+                    <span class="material-symbols-outlined">group</span> Gabung Reseller
+                </a>
+            </div>
+        </nav>
+        <div class="p-6 border-t border-outline-variant">
+            <a class="w-full bg-[#25D366] text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:shadow-lg transition-all" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+                WhatsApp Customer Service
+            </a>
+        </div>
+    </div>
+
+    <!-- Mini Bottom Nav for Mobile -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-surface/95 backdrop-blur-lg border-t border-outline-variant/30 z-50 flex justify-around items-center py-3 px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="index.html">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-primary" href="catalog.html">
+            <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Katalog</span>
+        </a>
+        <button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100 relative">
+            <span class="material-symbols-outlined">shopping_cart</span>
+            <span class="cart-badge absolute -top-1 -right-2 bg-secondary text-white text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Keranjang</span>
+        </button>
+        <a class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60 hover:opacity-100" href="reseller.html">
+            <span class="material-symbols-outlined">group</span>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Reseller</span>
+        </a>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a class="fixed bottom-24 right-6 md:bottom-8 md:right-8 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all group" href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp">
+        <svg class="w-8 h-8 fill-current" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+        <span class="absolute right-full mr-4 bg-white text-on-background px-4 py-2 rounded-lg text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Hubungi Stylist</span>
+    </a>
+
+    <!-- Core JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
